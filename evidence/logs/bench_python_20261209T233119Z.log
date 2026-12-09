@@ -1,0 +1,18 @@
+Temps (mediane de 3 executions, secondes) :
+  pandas_csv_local              1.501
+  duckdb_csv_local              1.171
+  duckdb_csv_s3                 1.001
+  duckdb_parquet_clean_s3       0.059
+pandas et DuckDB donnent exactement le meme resultat : True
+Volumetrie S3 : {"raw_csv": {"fichiers": 6, "octets": 3976314}, "clean_parquet": {"fichiers": 5, "octets": 316571}, "final": {"fichiers": 4, "octets": 15252}}
+ annee  type_local    n    med
+  2021 Appartement 1064 4688.0
+  2021      Maison  620 4033.0
+  2022 Appartement 1063 5180.0
+  2022      Maison  594 4620.0
+  2023 Appartement  907 5185.0
+  2023      Maison  455 4558.0
+  2024 Appartement  781 4886.0
+  2024      Maison  440 4510.0
+  2025 Appartement  911 4824.0
+  2025      Maison  480 4288.0

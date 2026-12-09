@@ -1,0 +1,5 @@
+[23:07:18Z] lecture_raw_csv                11.03 s
+[23:07:32Z] nettoyage_lignes               13.48 s
+[23:08:17Z] agregation_mutations           45.69 s
+[23:08:33Z] filtres_mutations              15.92 s
+[23:08:40Z] ecriture_clean_parquet          6.51 s

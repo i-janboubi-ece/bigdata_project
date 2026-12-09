@@ -1,0 +1,225 @@
+namespace=user-i-janboubi-ece  start=2026-12-09T22:41:16Z
+WARNING: Using incubator modules: jdk.incubator.vector
+/opt/spark/python/lib/pyspark.zip/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Lignes brutes : 22419  |  colonnes : 41  |  executeurs : k8s://https://kubernetes.default.svc:443
+[22:42:00Z] lecture_raw_csv                17.02 s
+26/12/09 22:42:01 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+   - Doublons exacts supprimes                                       22419 ->  21110  (-1309)
+   - Natures hors Vente (VEFA, echange, adjudication, terrain a batir)  21110 ->  17954  (-3156)
+   - Valeur fonciere manquante ou nulle                              17954 ->  17952  (-2)
+[22:42:18Z] nettoyage_lignes               17.13 s
+Mutations (ventes) distinctes : 9686
+[22:42:33Z] agregation_mutations           15.63 s
+   - [mutations] sans aucun logement (terrain, garage, commerce seul)   9686 ->   7812  (-1874)
+   - [mutations] multi-logements ou avec local d'activite             7812 ->   7377  (-435)
+   - [mutations] surface bati manquante ou < 9 m2                     7377 ->   7377  (-0)
+   - [mutations] prix/m2 hors [1000 ; 20000]                          7377 ->   7315  (-62)
+[22:42:38Z] filtres_mutations               4.32 s
+[22:42:52Z] ecriture_clean_parquet         14.12 s
+26/12/09 22:43:00 WARN AbstractS3ACommitterFactory: Using standard FileOutputCommitter to commit work. This is slow and potentially unsafe.
+26/12/09 22:43:11 WARN AbstractS3ACommitterFactory: Using standard FileOutputCommitter to commit work. This is slow and potentially unsafe.
+[22:43:12Z] datasets_finaux                20.09 s
+26/12/09 22:43:12 WARN AbstractS3ACommitterFactory: Using standard FileOutputCommitter to commit work. This is slow and potentially unsafe.
+26/12/09 22:43:15 WARN ExecutorPodsLifecycleManager: 1 new failed executors.
+26/12/09 22:43:15 WARN KubernetesClusterSchedulerBackend: OOM is detected.
+26/12/09 22:43:15 ERROR TaskSchedulerImpl: Lost executor 1 on 10.0.0.140: 
+The executor with id 1 exited with exit code 137(SIGKILL, possible container OOM).
+
+
+
+The API gave the following container statuses:
+
+
+	 container name: spark-kubernetes-executor
+	 container image: docker.io/inseefrlab/onyxia-vscode-pyspark:py3.14.7-spark4.3.0
+	 container state: terminated
+	 container started at: 2026-12-09T22:41:32Z
+	 container finished at: 2026-12-09T22:43:14Z
+	 exit code: 137
+	 termination reason: OOMKilled
+      
+26/12/09 22:43:15 WARN TaskSetManager: Lost task 0.0 in stage 165.0 (TID 110) (10.0.0.140 executor 1): ExecutorLostFailure (executor 1 exited caused by one of the running tasks) Reason: 
+The executor with id 1 exited with exit code 137(SIGKILL, possible container OOM).
+
+
+
+The API gave the following container statuses:
+
+
+	 container name: spark-kubernetes-executor
+	 container image: docker.io/inseefrlab/onyxia-vscode-pyspark:py3.14.7-spark4.3.0
+	 container state: terminated
+	 container started at: 2026-12-09T22:41:32Z
+	 container finished at: 2026-12-09T22:43:14Z
+	 exit code: 137
+	 termination reason: OOMKilled
+      
+26/12/09 22:43:15 ERROR ExecutorPodsAllocator: Failed to create executor pod 2. Total failures: 1
+io.fabric8.kubernetes.client.KubernetesClientException: Failure executing: POST at: https://kubernetes.default.svc:443/api/v1/namespaces/user-i-janboubi-ece/pods. Message: pods "dvf-larochelle-20261209t224122z-1f5a41a25cf7fd04-exec-2" is forbidden: exceeded quota: onyxia-quota, requested: requests.cpu=500m,requests.memory=624Mi, used: requests.cpu=700m,requests.memory=1Gi, limited: requests.cpu=1,requests.memory=1Gi. Received status: Status(apiVersion=v1, code=403, details=StatusDetails(causes=[], group=null, kind=pods, name=dvf-larochelle-20261209t224122z-1f5a41a25cf7fd04-exec-2, retryAfterSeconds=null, uid=null, additionalProperties={}), kind=Status, message=pods "dvf-larochelle-20261209t224122z-1f5a41a25cf7fd04-exec-2" is forbidden: exceeded quota: onyxia-quota, requested: requests.cpu=500m,requests.memory=624Mi, used: requests.cpu=700m,requests.memory=1Gi, limited: requests.cpu=1,requests.memory=1Gi, metadata=ListMeta(_continue=null, remainingItemCount=null, resourceVersion=null, selfLink=null, additionalProperties={}), reason=Forbidden, status=Failure, additionalProperties={}).
+	at io.fabric8.kubernetes.client.KubernetesClientException.copyAsCause(KubernetesClientException.java:205)
+	at io.fabric8.kubernetes.client.dsl.internal.OperationSupport.waitForResult(OperationSupport.java:507)
+	at io.fabric8.kubernetes.client.dsl.internal.OperationSupport.handleResponse(OperationSupport.java:524)
+	at io.fabric8.kubernetes.client.dsl.internal.OperationSupport.handleCreate(OperationSupport.java:340)
+	at io.fabric8.kubernetes.client.dsl.internal.BaseOperation.handleCreate(BaseOperation.java:766)
+	at io.fabric8.kubernetes.client.dsl.internal.BaseOperation.handleCreate(BaseOperation.java:98)
+	at io.fabric8.kubernetes.client.dsl.internal.CreateOnlyResourceOperation.create(CreateOnlyResourceOperation.java:42)
+	at io.fabric8.kubernetes.client.dsl.internal.BaseOperation.create(BaseOperation.java:1167)
+	at io.fabric8.kubernetes.client.dsl.internal.BaseOperation.create(BaseOperation.java:98)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsAllocator.$anonfun$requestNewExecutors$1(ExecutorPodsAllocator.scala:535)
+	at scala.collection.immutable.Range.foreach$mVc$sp(Range.scala:256)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsAllocator.requestNewExecutors(ExecutorPodsAllocator.scala:505)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsAllocator.$anonfun$onNewSnapshots$36(ExecutorPodsAllocator.scala:431)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsAllocator.$anonfun$onNewSnapshots$36$adapted(ExecutorPodsAllocator.scala:419)
+	at scala.collection.immutable.List.foreach(List.scala:323)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsAllocator.onNewSnapshots(ExecutorPodsAllocator.scala:419)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsAllocator.$anonfun$start$3(ExecutorPodsAllocator.scala:154)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsAllocator.$anonfun$start$3$adapted(ExecutorPodsAllocator.scala:153)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsSnapshotsStoreImpl$SnapshotsSubscriber.org$apache$spark$scheduler$cluster$k8s$ExecutorPodsSnapshotsStoreImpl$SnapshotsSubscriber$$processSnapshotsInternal(ExecutorPodsSnapshotsStoreImpl.scala:143)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsSnapshotsStoreImpl$SnapshotsSubscriber.processSnapshots(ExecutorPodsSnapshotsStoreImpl.scala:131)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsSnapshotsStoreImpl.$anonfun$addSubscriber$1(ExecutorPodsSnapshotsStoreImpl.scala:85)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: io.fabric8.kubernetes.client.KubernetesClientException: Failure executing: POST at: https://kubernetes.default.svc:443/api/v1/namespaces/user-i-janboubi-ece/pods. Message: pods "dvf-larochelle-20261209t224122z-1f5a41a25cf7fd04-exec-2" is forbidden: exceeded quota: onyxia-quota, requested: requests.cpu=500m,requests.memory=624Mi, used: requests.cpu=700m,requests.memory=1Gi, limited: requests.cpu=1,requests.memory=1Gi. Received status: Status(apiVersion=v1, code=403, details=StatusDetails(causes=[], group=null, kind=pods, name=dvf-larochelle-20261209t224122z-1f5a41a25cf7fd04-exec-2, retryAfterSeconds=null, uid=null, additionalProperties={}), kind=Status, message=pods "dvf-larochelle-20261209t224122z-1f5a41a25cf7fd04-exec-2" is forbidden: exceeded quota: onyxia-quota, requested: requests.cpu=500m,requests.memory=624Mi, used: requests.cpu=700m,requests.memory=1Gi, limited: requests.cpu=1,requests.memory=1Gi, metadata=ListMeta(_continue=null, remainingItemCount=null, resourceVersion=null, selfLink=null, additionalProperties={}), reason=Forbidden, status=Failure, additionalProperties={}).
+	at io.fabric8.kubernetes.client.dsl.internal.OperationSupport.requestFailure(OperationSupport.java:642)
+	at io.fabric8.kubernetes.client.dsl.internal.OperationSupport.requestFailure(OperationSupport.java:622)
+	at io.fabric8.kubernetes.client.dsl.internal.OperationSupport.assertResponseCode(OperationSupport.java:582)
+	at io.fabric8.kubernetes.client.dsl.internal.OperationSupport.lambda$handleResponse$0(OperationSupport.java:549)
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:646)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture.complete(CompletableFuture.java:2179)
+	at io.fabric8.kubernetes.client.http.StandardHttpClient.lambda$completeOrCancel$10(StandardHttpClient.java:141)
+	at java.base/java.util.concurrent.CompletableFuture.uniWhenComplete(CompletableFuture.java:863)
+	at java.base/java.util.concurrent.CompletableFuture$UniWhenComplete.tryFire(CompletableFuture.java:841)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture.complete(CompletableFuture.java:2179)
+	at io.fabric8.kubernetes.client.http.ByteArrayBodyHandler.onBodyDone(ByteArrayBodyHandler.java:51)
+	at java.base/java.util.concurrent.CompletableFuture.uniWhenComplete(CompletableFuture.java:863)
+	at java.base/java.util.concurrent.CompletableFuture$UniWhenComplete.tryFire(CompletableFuture.java:841)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture.complete(CompletableFuture.java:2179)
+	at io.fabric8.kubernetes.client.vertx.VertxHttpRequest.lambda$consumeBytes$1(VertxHttpRequest.java:84)
+	at io.vertx.core.impl.ContextInternal.dispatch(ContextInternal.java:270)
+	at io.vertx.core.impl.ContextInternal.dispatch(ContextInternal.java:252)
+	at io.vertx.core.http.impl.HttpEventHandler.handleEnd(HttpEventHandler.java:76)
+	at io.vertx.core.http.impl.HttpClientResponseImpl.handleEnd(HttpClientResponseImpl.java:250)
+	at io.vertx.core.http.impl.Http1xClientConnection$StreamImpl.lambda$new$0(Http1xClientConnection.java:448)
+	at io.vertx.core.streams.impl.InboundBuffer.handleEvent(InboundBuffer.java:279)
+	at io.vertx.core.streams.impl.InboundBuffer.write(InboundBuffer.java:157)
+	at io.vertx.core.http.impl.Http1xClientConnection$StreamImpl.handleEnd(Http1xClientConnection.java:758)
+	at io.vertx.core.impl.ContextImpl.lambda$execute$7(ContextImpl.java:329)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:148)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:141)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:535)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:201)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1195)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	... 1 more
+26/12/09 22:43:16 ERROR ExecutorPodsAllocator: Failed to create executor pod 3. Total failures: 2
+io.fabric8.kubernetes.client.KubernetesClientException: Failure executing: POST at: https://kubernetes.default.svc:443/api/v1/namespaces/user-i-janboubi-ece/pods. Message: pods "dvf-larochelle-20261209t224122z-1f5a41a25cf7fd04-exec-3" is forbidden: exceeded quota: onyxia-quota, requested: requests.cpu=500m,requests.memory=624Mi, used: requests.cpu=700m,requests.memory=1Gi, limited: requests.cpu=1,requests.memory=1Gi. Received status: Status(apiVersion=v1, code=403, details=StatusDetails(causes=[], group=null, kind=pods, name=dvf-larochelle-20261209t224122z-1f5a41a25cf7fd04-exec-3, retryAfterSeconds=null, uid=null, additionalProperties={}), kind=Status, message=pods "dvf-larochelle-20261209t224122z-1f5a41a25cf7fd04-exec-3" is forbidden: exceeded quota: onyxia-quota, requested: requests.cpu=500m,requests.memory=624Mi, used: requests.cpu=700m,requests.memory=1Gi, limited: requests.cpu=1,requests.memory=1Gi, metadata=ListMeta(_continue=null, remainingItemCount=null, resourceVersion=null, selfLink=null, additionalProperties={}), reason=Forbidden, status=Failure, additionalProperties={}).
+	at io.fabric8.kubernetes.client.KubernetesClientException.copyAsCause(KubernetesClientException.java:205)
+	at io.fabric8.kubernetes.client.dsl.internal.OperationSupport.waitForResult(OperationSupport.java:507)
+	at io.fabric8.kubernetes.client.dsl.internal.OperationSupport.handleResponse(OperationSupport.java:524)
+	at io.fabric8.kubernetes.client.dsl.internal.OperationSupport.handleCreate(OperationSupport.java:340)
+	at io.fabric8.kubernetes.client.dsl.internal.BaseOperation.handleCreate(BaseOperation.java:766)
+	at io.fabric8.kubernetes.client.dsl.internal.BaseOperation.handleCreate(BaseOperation.java:98)
+	at io.fabric8.kubernetes.client.dsl.internal.CreateOnlyResourceOperation.create(CreateOnlyResourceOperation.java:42)
+	at io.fabric8.kubernetes.client.dsl.internal.BaseOperation.create(BaseOperation.java:1167)
+	at io.fabric8.kubernetes.client.dsl.internal.BaseOperation.create(BaseOperation.java:98)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsAllocator.$anonfun$requestNewExecutors$1(ExecutorPodsAllocator.scala:535)
+	at scala.collection.immutable.Range.foreach$mVc$sp(Range.scala:256)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsAllocator.requestNewExecutors(ExecutorPodsAllocator.scala:505)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsAllocator.$anonfun$onNewSnapshots$36(ExecutorPodsAllocator.scala:431)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsAllocator.$anonfun$onNewSnapshots$36$adapted(ExecutorPodsAllocator.scala:419)
+	at scala.collection.immutable.List.foreach(List.scala:323)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsAllocator.onNewSnapshots(ExecutorPodsAllocator.scala:419)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsAllocator.$anonfun$start$3(ExecutorPodsAllocator.scala:154)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsAllocator.$anonfun$start$3$adapted(ExecutorPodsAllocator.scala:153)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsSnapshotsStoreImpl$SnapshotsSubscriber.org$apache$spark$scheduler$cluster$k8s$ExecutorPodsSnapshotsStoreImpl$SnapshotsSubscriber$$processSnapshotsInternal(ExecutorPodsSnapshotsStoreImpl.scala:143)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsSnapshotsStoreImpl$SnapshotsSubscriber.processSnapshots(ExecutorPodsSnapshotsStoreImpl.scala:131)
+	at org.apache.spark.scheduler.cluster.k8s.ExecutorPodsSnapshotsStoreImpl.$anonfun$addSubscriber$1(ExecutorPodsSnapshotsStoreImpl.scala:85)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: io.fabric8.kubernetes.client.KubernetesClientException: Failure executing: POST at: https://kubernetes.default.svc:443/api/v1/namespaces/user-i-janboubi-ece/pods. Message: pods "dvf-larochelle-20261209t224122z-1f5a41a25cf7fd04-exec-3" is forbidden: exceeded quota: onyxia-quota, requested: requests.cpu=500m,requests.memory=624Mi, used: requests.cpu=700m,requests.memory=1Gi, limited: requests.cpu=1,requests.memory=1Gi. Received status: Status(apiVersion=v1, code=403, details=StatusDetails(causes=[], group=null, kind=pods, name=dvf-larochelle-20261209t224122z-1f5a41a25cf7fd04-exec-3, retryAfterSeconds=null, uid=null, additionalProperties={}), kind=Status, message=pods "dvf-larochelle-20261209t224122z-1f5a41a25cf7fd04-exec-3" is forbidden: exceeded quota: onyxia-quota, requested: requests.cpu=500m,requests.memory=624Mi, used: requests.cpu=700m,requests.memory=1Gi, limited: requests.cpu=1,requests.memory=1Gi, metadata=ListMeta(_continue=null, remainingItemCount=null, resourceVersion=null, selfLink=null, additionalProperties={}), reason=Forbidden, status=Failure, additionalProperties={}).
+	at io.fabric8.kubernetes.client.dsl.internal.OperationSupport.requestFailure(OperationSupport.java:642)
+	at io.fabric8.kubernetes.client.dsl.internal.OperationSupport.requestFailure(OperationSupport.java:622)
+	at io.fabric8.kubernetes.client.dsl.internal.OperationSupport.assertResponseCode(OperationSupport.java:582)
+	at io.fabric8.kubernetes.client.dsl.internal.OperationSupport.lambda$handleResponse$0(OperationSupport.java:549)
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:646)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture.complete(CompletableFuture.java:2179)
+	at io.fabric8.kubernetes.client.http.StandardHttpClient.lambda$completeOrCancel$10(StandardHttpClient.java:141)
+	at java.base/java.util.concurrent.CompletableFuture.uniWhenComplete(CompletableFuture.java:863)
+	at java.base/java.util.concurrent.CompletableFuture$UniWhenComplete.tryFire(CompletableFuture.java:841)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture.complete(CompletableFuture.java:2179)
+	at io.fabric8.kubernetes.client.http.ByteArrayBodyHandler.onBodyDone(ByteArrayBodyHandler.java:51)
+	at java.base/java.util.concurrent.CompletableFuture.uniWhenComplete(CompletableFuture.java:863)
+	at java.base/java.util.concurrent.CompletableFuture$UniWhenComplete.tryFire(CompletableFuture.java:841)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture.complete(CompletableFuture.java:2179)
+	at io.fabric8.kubernetes.client.vertx.VertxHttpRequest.lambda$consumeBytes$1(VertxHttpRequest.java:84)
+	at io.vertx.core.impl.ContextInternal.dispatch(ContextInternal.java:270)
+	at io.vertx.core.impl.ContextInternal.dispatch(ContextInternal.java:252)
+	at io.vertx.core.http.impl.HttpEventHandler.handleEnd(HttpEventHandler.java:76)
+	at io.vertx.core.http.impl.HttpClientResponseImpl.handleEnd(HttpClientResponseImpl.java:250)
+	at io.vertx.core.http.impl.Http1xClientConnection$StreamImpl.lambda$new$0(Http1xClientConnection.java:448)
+	at io.vertx.core.streams.impl.InboundBuffer.handleEvent(InboundBuffer.java:279)
+	at io.vertx.core.streams.impl.InboundBuffer.write(InboundBuffer.java:157)
+	at io.vertx.core.http.impl.Http1xClientConnection$StreamImpl.handleEnd(Http1xClientConnection.java:758)
+	at io.vertx.core.impl.ContextImpl.lambda$execute$7(ContextImpl.java:329)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:148)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:141)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:535)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:201)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1195)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	... 1 more
+
+=== prix_m2_annuel ===
++-----+-----------+---------+--------------+-----------+-----------+-------------+-----------+---------------+---------------+
+|annee|segment    |nb_ventes|prix_m2_median|prix_m2_p25|prix_m2_p75|prix_m2_moyen|prix_median|surface_mediane|evol_median_pct|
++-----+-----------+---------+--------------+-----------+-----------+-------------+-----------+---------------+---------------+
+|2021 |Appartement|1064     |4688.0        |3856.0     |5556.0     |4682.0       |190785.0   |45.0           |NULL           |
+|2022 |Appartement|1063     |5180.0        |4109.0     |6143.0     |5095.0       |202500.0   |45.0           |10.5           |
+|2023 |Appartement|907      |5185.0        |4157.0     |6108.0     |5115.0       |200000.0   |44.0           |0.1            |
+|2024 |Appartement|781      |4886.0        |3915.0     |5837.0     |4910.0       |197300.0   |45.0           |-5.8           |
+|2025 |Appartement|911      |4824.0        |3968.0     |5669.0     |4784.0       |195000.0   |45.0           |-1.3           |
+|2021 |Maison     |620      |4033.0        |3191.0     |5101.0     |4283.0       |355179.0   |90.0           |NULL           |
+|2022 |Maison     |594      |4620.0        |3657.0     |5986.0     |4934.0       |393000.0   |88.5           |14.6           |
+|2023 |Maison     |455      |4558.0        |3571.0     |5822.0     |4807.0       |410000.0   |91.0           |-1.3           |
+|2024 |Maison     |440      |4510.0        |3481.0     |5509.0     |4678.0       |368925.0   |88.0           |-1.0           |
+|2025 |Maison     |480      |4288.0        |3351.0     |5445.0     |4535.0       |360000.0   |90.0           |-4.9           |
++-----+-----------+---------+--------------+-----------+-----------+-------------+-----------+---------------+---------------+
+
+=== top sections ===
++-----------+-------+---------+--------------+--------+--------+-------------------------+----+
+|segment    |section|nb_ventes|prix_m2_median|lat     |lon     |voie_principale          |rang|
++-----------+-------+---------+--------------+--------+--------+-------------------------+----+
+|Appartement|000HK  |133      |6087.0        |46.1515 |-1.15524|RUE LA HUGUENOTE         |1   |
+|Appartement|000AS  |53       |6000.0        |46.15612|-1.17146|RUE PHILIPPE VINCENT     |2   |
+|Appartement|000HE  |202      |5786.0        |46.13958|-1.15938|RUE ALFRED KASTLER       |3   |
+|Appartement|000AR  |37       |5732.0        |46.15837|-1.16307|AV JEAN GUITON           |4   |
+|Appartement|000EI  |113      |5714.0        |46.15551|-1.14656|RUE DU REMPART ST-CLAUDE |5   |
+|Maison     |000AS  |71       |6189.0        |46.15837|-1.16853|RUE EMILE RACAUD         |1   |
+|Maison     |000AR  |48       |5961.0        |46.15793|-1.16441|RUE JEANNE D ALBRET      |2   |
+|Maison     |000AO  |103      |5714.0        |46.16628|-1.16129|RUE BASTION DE L EVANGILE|3   |
+|Maison     |000AN  |45       |5667.0        |46.16927|-1.15633|RUE VAUBAN               |4   |
+|Maison     |000CI  |71       |5613.0        |46.17388|-1.15345|RUE DES FRERES JOUSSEAUME|5   |
++-----------+-------+---------+--------------+--------+--------+-------------------------+----+
+
+{"app_id": "spark-9e0bb8f6b04f4af3a0e110d7770423ee", "total_s": 88.3, "timings_s": {"lecture_raw_csv": 17.02, "nettoyage_lignes": 17.13, "agregation_mutations": 15.63, "filtres_mutations": 4.32, "ecriture_clean_parquet": 14.12, "datasets_finaux": 20.09}}
+end=2026-12-09T22:43:53Z

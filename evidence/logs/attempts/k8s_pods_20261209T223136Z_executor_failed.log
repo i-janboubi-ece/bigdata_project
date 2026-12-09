@@ -1,0 +1,88 @@
+--- 22:31:36Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:31:39Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:31:41Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:31:43Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:31:45Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:31:48Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:31:50Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:31:52Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-1   1/1     Running   0          2s    10.0.0.50   compute-03   <none>           <none>
+--- 22:31:54Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-1   1/1     Running   0          5s    10.0.0.50   compute-03   <none>           <none>
+--- 22:31:57Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-1   1/1     Running   0          7s    10.0.0.50   compute-03   <none>           <none>
+--- 22:31:59Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-1   1/1     Running   0          9s    10.0.0.50   compute-03   <none>           <none>
+--- 22:32:01Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-1   1/1     Running   0          11s   10.0.0.50   compute-03   <none>           <none>
+--- 22:32:03Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-1   1/1     Running   0          13s   10.0.0.50   compute-03   <none>           <none>
+--- 22:32:05Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-1   1/1     Running   0          15s   10.0.0.50   compute-03   <none>           <none>
+--- 22:32:07Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-1   1/1     Running   0          17s   10.0.0.50   compute-03   <none>           <none>
+--- 22:32:09Z
+NAME                                                      READY   STATUS        RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-1   0/1     Terminating   0          19s   10.0.0.50   compute-03   <none>           <none>
+--- 22:32:11Z
+NAME                                                      READY   STATUS              RESTARTS   AGE   IP       NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-3   0/1     ContainerCreating   0          2s    <none>   compute-03   <none>           <none>
+--- 22:32:14Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-3   1/1     Running   0          4s    10.0.0.198   compute-03   <none>           <none>
+--- 22:32:16Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-3   1/1     Running   0          6s    10.0.0.198   compute-03   <none>           <none>
+--- 22:32:18Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-3   1/1     Running   0          8s    10.0.0.198   compute-03   <none>           <none>
+--- 22:32:20Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-3   1/1     Running   0          11s   10.0.0.198   compute-03   <none>           <none>
+--- 22:32:23Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-3   1/1     Running   0          13s   10.0.0.198   compute-03   <none>           <none>
+--- 22:32:25Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-3   1/1     Running   0          15s   10.0.0.198   compute-03   <none>           <none>
+--- 22:32:27Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-3   1/1     Running   0          18s   10.0.0.198   compute-03   <none>           <none>
+--- 22:32:30Z
+NAME                                                      READY   STATUS   RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223143z-7d1605a25cef259d-exec-3   0/1     Error    0          20s   10.0.0.198   compute-03   <none>           <none>
+--- 22:32:32Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:32:34Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:32:36Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:32:38Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:32:41Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:32:43Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:32:45Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:32:47Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:32:49Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:32:51Z
+No resources found in user-i-janboubi-ece namespace.

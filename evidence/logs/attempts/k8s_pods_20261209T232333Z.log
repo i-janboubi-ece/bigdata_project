@@ -1,0 +1,143 @@
+--- 23:23:33Z
+No resources found in user-i-janboubi-ece namespace.
+--- 23:23:35Z
+No resources found in user-i-janboubi-ece namespace.
+--- 23:23:37Z
+No resources found in user-i-janboubi-ece namespace.
+--- 23:23:40Z
+No resources found in user-i-janboubi-ece namespace.
+--- 23:23:42Z
+No resources found in user-i-janboubi-ece namespace.
+--- 23:23:44Z
+No resources found in user-i-janboubi-ece namespace.
+--- 23:23:46Z
+No resources found in user-i-janboubi-ece namespace.
+--- 23:23:49Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          2s    10.0.6.43   compute-01   <none>           <none>
+--- 23:23:51Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          4s    10.0.6.43   compute-01   <none>           <none>
+--- 23:23:53Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          6s    10.0.6.43   compute-01   <none>           <none>
+--- 23:23:55Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          9s    10.0.6.43   compute-01   <none>           <none>
+--- 23:23:58Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          11s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:00Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          13s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:02Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          16s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:05Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          18s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:07Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          20s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:09Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          22s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:11Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          24s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:13Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          26s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:15Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          29s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:18Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          31s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:20Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          33s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:22Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          35s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:24Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          37s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:26Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          40s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:29Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          42s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:31Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          44s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:33Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          46s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:35Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          48s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:37Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          51s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:40Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          53s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:42Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          55s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:44Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          57s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:46Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          59s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:48Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          62s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:51Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          64s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:53Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          66s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:55Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          68s   10.0.6.43   compute-01   <none>           <none>
+--- 23:24:58Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          71s   10.0.6.43   compute-01   <none>           <none>
+--- 23:25:00Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          73s   10.0.6.43   compute-01   <none>           <none>
+--- 23:25:02Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          75s   10.0.6.43   compute-01   <none>           <none>
+--- 23:25:04Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          77s   10.0.6.43   compute-01   <none>           <none>
+--- 23:25:06Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          80s   10.0.6.43   compute-01   <none>           <none>
+--- 23:25:09Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          82s   10.0.6.43   compute-01   <none>           <none>
+--- 23:25:11Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          84s   10.0.6.43   compute-01   <none>           <none>
+--- 23:25:13Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          86s   10.0.6.43   compute-01   <none>           <none>
+--- 23:25:15Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          88s   10.0.6.43   compute-01   <none>           <none>
+--- 23:25:17Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          91s   10.0.6.43   compute-01   <none>           <none>
+--- 23:25:20Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Running   0          93s   10.0.6.43   compute-01   <none>           <none>
+--- 23:25:22Z
+NAME                                                      READY   STATUS        RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t232339z-717feda25d1eb358-exec-1   1/1     Terminating   0          95s   10.0.6.43   compute-01   <none>           <none>

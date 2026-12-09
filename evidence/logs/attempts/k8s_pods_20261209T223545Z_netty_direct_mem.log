@@ -1,0 +1,87 @@
+--- 22:35:45Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:35:47Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:35:49Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:35:51Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:35:53Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:35:56Z
+No resources found in user-i-janboubi-ece namespace.
+--- 22:35:58Z
+NAME                                                      READY   STATUS              RESTARTS   AGE   IP       NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     ContainerCreating   0          0s    <none>   compute-03   <none>           <none>
+--- 22:36:00Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   1/1     Running   0          2s    10.0.0.68   compute-03   <none>           <none>
+--- 22:36:02Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   1/1     Running   0          5s    10.0.0.68   compute-03   <none>           <none>
+--- 22:36:05Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   1/1     Running   0          7s    10.0.0.68   compute-03   <none>           <none>
+--- 22:36:07Z
+NAME                                                      READY   STATUS   RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error    0          9s    10.0.0.68   compute-03   <none>           <none>
+--- 22:36:09Z
+NAME                                                      READY   STATUS              RESTARTS   AGE   IP          NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error               0          11s   10.0.0.68   compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   0/1     ContainerCreating   0          0s    <none>      compute-03   <none>           <none>
+--- 22:36:11Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error     0          14s   10.0.0.68    compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   1/1     Running   0          3s    10.0.0.246   compute-03   <none>           <none>
+--- 22:36:14Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error     0          16s   10.0.0.68    compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   1/1     Running   0          5s    10.0.0.246   compute-03   <none>           <none>
+--- 22:36:16Z
+NAME                                                      READY   STATUS    RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error     0          18s   10.0.0.68    compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   1/1     Running   0          7s    10.0.0.246   compute-03   <none>           <none>
+--- 22:36:18Z
+NAME                                                      READY   STATUS   RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error    0          21s   10.0.0.68    compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   0/1     Error    0          10s   10.0.0.246   compute-03   <none>           <none>
+--- 22:36:21Z
+NAME                                                      READY   STATUS   RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error    0          23s   10.0.0.68    compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   0/1     Error    0          12s   10.0.0.246   compute-03   <none>           <none>
+--- 22:36:23Z
+NAME                                                      READY   STATUS   RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error    0          25s   10.0.0.68    compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   0/1     Error    0          14s   10.0.0.246   compute-03   <none>           <none>
+--- 22:36:25Z
+NAME                                                      READY   STATUS   RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error    0          27s   10.0.0.68    compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   0/1     Error    0          16s   10.0.0.246   compute-03   <none>           <none>
+--- 22:36:27Z
+NAME                                                      READY   STATUS   RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error    0          29s   10.0.0.68    compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   0/1     Error    0          18s   10.0.0.246   compute-03   <none>           <none>
+--- 22:36:29Z
+NAME                                                      READY   STATUS   RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error    0          32s   10.0.0.68    compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   0/1     Error    0          21s   10.0.0.246   compute-03   <none>           <none>
+--- 22:36:32Z
+NAME                                                      READY   STATUS   RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error    0          34s   10.0.0.68    compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   0/1     Error    0          23s   10.0.0.246   compute-03   <none>           <none>
+--- 22:36:34Z
+NAME                                                      READY   STATUS   RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error    0          36s   10.0.0.68    compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   0/1     Error    0          25s   10.0.0.246   compute-03   <none>           <none>
+--- 22:36:36Z
+NAME                                                      READY   STATUS   RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error    0          38s   10.0.0.68    compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   0/1     Error    0          27s   10.0.0.246   compute-03   <none>           <none>
+--- 22:36:38Z
+NAME                                                      READY   STATUS   RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error    0          40s   10.0.0.68    compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   0/1     Error    0          29s   10.0.0.246   compute-03   <none>           <none>
+--- 22:36:40Z
+NAME                                                      READY   STATUS   RESTARTS   AGE   IP           NODE         NOMINATED NODE   READINESS GATES
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-1   0/1     Error    0          42s   10.0.0.68    compute-03   <none>           <none>
+dvf-larochelle-20261209t223551z-3cfe42a25cf2ec7f-exec-3   0/1     Error    0          31s   10.0.0.246   compute-03   <none>           <none>
