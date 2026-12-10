@@ -6,7 +6,7 @@
 # =============================================================================
 set -euo pipefail
 
-BUCKET="${BUCKET:-user-i-janboubi-ece}"
+BUCKET="${BUCKET:-${KUBERNETES_NAMESPACE:-user-i-janboubi-ece}}"
 PREFIX="${PREFIX:-bigdata_project}"
 COMMUNE="${COMMUNE:-17300}"            # code INSEE La Rochelle
 DEPT="${COMMUNE:0:2}"
