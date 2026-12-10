@@ -29,7 +29,7 @@ Comment le prix médian au m² des appartements et des maisons anciens a-t-il é
 
 ## Reproduction (terminal du service vscode-pyspark)
 ```bash
-git clone https://github.com/ISMAILJANBOUBI/bigdata_project.git && cd bigdata_project
+git clone https://github.com/i-janboubi-ece/bigdata_project.git && cd bigdata_project
 export BUCKET=user-i-janboubi-ece      # ou votre propre bucket Onyxia
 ./src/01_ingest.sh                     # 1. télécharge 2021-2025, vérifie 1-5 Mo, dépose sur S3 raw/
 ./src/run_spark_k8s.sh                 # 2. Spark : driver dans le pod, exécuteur = pod Kubernetes (~80 s)
