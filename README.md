@@ -1,6 +1,6 @@
 # Prix de l'immobilier à La Rochelle 2021-2025 (DVF) — projet Framework Big Data
 
-**Auteurs** : JANBOUBI Ismaïl — CHABBA Ayoub (groupe GrXX)
+**Auteurs** : JANBOUBI Ismaïl — CHABBA Ayoub 
 
 ## Prérequis
 - Service Onyxia **vscode-pyspark** (image `inseefrlab/onyxia-vscode-pyspark:py3.14.7-spark4.3.0` : Spark 4.3, DuckDB 2.0, pandas, aws-cli, kubectl) avec le rôle Kubernetes activé (création de pods dans le namespace).
