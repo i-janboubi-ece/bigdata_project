@@ -16,7 +16,7 @@ import time
 
 import duckdb
 
-BUCKET = os.getenv("BUCKET", "user-i-janboubi-ece")
+BUCKET = os.getenv("BUCKET", os.getenv("KUBERNETES_NAMESPACE", "user-i-janboubi-ece"))
 PREFIX = os.getenv("PREFIX", "bigdata_project")
 BASE = f"s3://{BUCKET}/{PREFIX}"
 RAW = f"{BASE}/raw/dvf_17300/annee=*/*.csv"
