@@ -21,9 +21,9 @@ Comment le prix médian au m² des appartements et des maisons anciens a-t-il é
 ## Chemins S3 (bucket `user-i-janboubi-ece`, préfixe `bigdata_project/`)
 | Zone | Chemin |
 |---|---|
-| Brut (raw) | `s3://user-i-janboubi-ece/bigdata_project/raw/dvf_17300/annee=YYYY/dvf_17300_YYYY.csv` + `_MANIFEST.txt` |
-| Nettoyé | `s3://user-i-janboubi-ece/bigdata_project/processed/clean/dvf_ventes_mono_logement/annee=YYYY/` (Parquet) |
-| Final | `s3://user-i-janboubi-ece/bigdata_project/processed/final/{prix_m2_annuel,prix_m2_sections}/` (Parquet) et `.../final/csv/` |
+| Brut — **bronze** | `s3://user-i-janboubi-ece/bigdata_project/raw/dvf_17300/annee=YYYY/dvf_17300_YYYY.csv` + `_MANIFEST.txt` |
+| Nettoyé — **silver** | `s3://user-i-janboubi-ece/bigdata_project/processed/clean/dvf_ventes_mono_logement/annee=YYYY/` (Parquet) |
+| Final — **gold** | `s3://user-i-janboubi-ece/bigdata_project/processed/final/{prix_m2_annuel,prix_m2_sections}/` (Parquet) et `.../final/csv/` |
 | Qualité / mesures | `.../processed/quality/run=<RUN_ID>/quality_report.json`, `.../processed/benchmarks/` |
 | Référence | `s3://user-i-janboubi-ece/bigdata_project/reference/etalab_stats_dvf_17300.csv` |
 
