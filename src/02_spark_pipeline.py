@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 from pyspark.sql import SparkSession, Window, functions as F
 
 p = argparse.ArgumentParser()
-p.add_argument("--bucket", default=os.getenv("BUCKET", "user-i-janboubi-ece"))
+p.add_argument("--bucket", default=os.getenv("BUCKET", os.getenv("KUBERNETES_NAMESPACE", "user-i-janboubi-ece")))
 p.add_argument("--prefix", default=os.getenv("PREFIX", "bigdata_project"))
 p.add_argument("--commune", default="17300")
 p.add_argument("--out-prefix", default=None, help="prefixe de sortie (benchmarks) ; defaut = --prefix")
