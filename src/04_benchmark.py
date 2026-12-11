@@ -13,7 +13,7 @@ import time
 import duckdb
 import pandas as pd
 
-BUCKET = os.getenv("BUCKET", "user-i-janboubi-ece")
+BUCKET = os.getenv("BUCKET", os.getenv("KUBERNETES_NAMESPACE", "user-i-janboubi-ece"))
 BASE = f"s3://{BUCKET}/{os.getenv('PREFIX', 'bigdata_project')}"
 LOCAL = "/tmp/bigdata_project/raw"
 if not glob.glob(f"{LOCAL}/annee=*/*.csv"):
