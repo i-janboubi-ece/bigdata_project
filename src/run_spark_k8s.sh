@@ -13,7 +13,7 @@ echo "namespace=$KUBERNETES_NAMESPACE  start=$(date -u +%FT%TZ)" | tee "$LOG"
 ( while true; do echo "--- $(date -u +%T)Z"; kubectl get pods -l spark-role=executor -o wide 2>&1; sleep 2; done ) > "$PODLOG" &
 WATCH=$!
 trap 'kill $WATCH 2>/dev/null || true' EXIT
-spark-submit --properties-file ${SPARK_DEFAULTS:-/usr/local/lib/spark/conf/spark-defaults.conf} \
+spark-submit --properties-file ${SPARK_DEFAULTS:-${SPARK_HOME:-/usr/local/lib/spark}/conf/spark-defaults.conf} \
   --conf spark.dynamicAllocation.enabled=false \
   --conf spark.executor.instances=${EXECUTORS:-1} \
   --conf spark.executor.cores=${EXECUTOR_CORES:-1} \
